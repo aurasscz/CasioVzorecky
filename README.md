@@ -248,5 +248,10 @@ od společnosti Anthropic, a to celý v jedné session (prosinec 2026).
   se počítá i stažení a kompilace celého toolchainu pro Casio (GCC pro
   procesor SuperH, fxSDK, gint), návrh databáze vzorců, numerického řešiče
   a uživatelského rozhraní, testy a simulátor displeje.
-- **Spotřeba tokenů a cena:** Claude Code během práce nevidí počet
-  spotřebovaných tokenů ani jejich cenu, proto tu nejsou uvedené.
+- **Spotřeba tokenů (odhad):** zhruba 80 požadavků na model; dohromady
+  asi 6–7 milionů vstupních tokenů (z velké části znovu načítaná,
+  cachovaná historie konverzace), kolem 150 tisíc nově zapsaných do cache
+  a asi 80 tisíc výstupních tokenů (kód, texty, úvahy).
+- **Cena (odhad podle ceníku API):** přibližně 3–8 USD, nejpravděpodobněji
+  kolem 4 USD. Jde o odhad z délky konverzace, ne o změřenou hodnotu.
+  Při práci v rámci předplatného Claude se nic navíc neplatí.
