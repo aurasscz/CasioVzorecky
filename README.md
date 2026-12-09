@@ -238,3 +238,15 @@ make -C sim sim && cd sim && ./sim 1 DOWN DOWN EXE 1 0 EXE 1 0 EXE DOWN NEG 2 EX
 - `src/numfmt.c` – formátování čísel a vyhodnocení vstupu
 - `src/main.c` – uživatelské rozhraní (gint)
 - `sim/`, `test/` – simulátor a testy pro PC
+
+## O vzniku projektu
+
+Projekt vytvořila AI v nástroji [Claude Code](https://claude.com/claude-code)
+od společnosti Anthropic, a to celý v jedné session (prosinec 2026).
+
+- **Doba práce:** zhruba 25 minut od zadání po první funkční verzi. Do toho
+  se počítá i stažení a kompilace celého toolchainu pro Casio (GCC pro
+  procesor SuperH, fxSDK, gint), návrh databáze vzorců, numerického řešiče
+  a uživatelského rozhraní, testy a simulátor displeje.
+- **Spotřeba tokenů a cena:** Claude Code během práce nevidí počet
+  spotřebovaných tokenů ani jejich cenu, proto tu nejsou uvedené.
